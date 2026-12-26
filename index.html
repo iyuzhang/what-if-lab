@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>借一天光 · Borrowed Daylight — What If Lab</title>
+<meta name="theme-color" content="#f6f3e9">
+<meta name="description" content="两张打印胶片，一张描图纸。让阳光放映一部三帧电影。A solar cinema experiment by iyuzhang, with a 3D film, an optical simulation and printable patterns.">
+<link rel="canonical" href="https://iyuzhang.github.io/what-if-lab/">
+<meta property="og:title" content="借一天光 · A film played by sunlight">
+<meta property="og:description" content="What If Lab 001 · 两张胶片，一张纸，三帧电影。Watch, experiment and build a window-sized cinema.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iyuzhang.github.io/what-if-lab/">
+<meta property="og:image" content="https://iyuzhang.github.io/what-if-lab/site/cover.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/sun.svg">
+<link rel="stylesheet" href="site/lab.css">
+<script src="site/lab.js" defer></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="./"><img src="site/sun.svg" alt="" width="39" height="39">What If Lab</a>
+  <nav><a class="lang" href="?lang=en" lang="en">English</a><a href="https://github.com/iyuzhang/what-if-lab">GitHub ↗</a></nav>
+</header>
+<main>
+  <section id="film" class="wrap hero">
+    <div class="intro">
+      <p class="index" data-en="Experiment 001　/　Light & time">奇想实验室　/　实验 001</p>
+      <h1 data-en="Borrowed Daylight">借一天光</h1>
+      <p class="lead" data-en="A three-frame film that takes almost three hours to play.">一部只有三帧，却要放将近三个小时的电影。</p>
+      <p data-en="Two printed sheets sit 3 mm apart. As the Sun moves, a whale leaps across a sheet of tracing paper. The frame stays still.">两张透明胶片，隔开 3 毫米。窗边的相框一动不动，阳光却让一头鲸鱼在描图纸上跃出海面。</p>
+      <div class="links">
+        <a class="action" href="#test" data-en="Move the Sun ↓">试着移动太阳 ↓</a>
+        <a href="ideas/001-solar-cinema/kit/whale-a4.pdf" download data-en="A4 print file ↓">下载 A4 打印稿 ↓</a>
+      </div>
+    </div>
+    <figure>
+      <div class="screen">
+        <video controls muted playsinline preload="none" poster="ideas/001-solar-cinema/media/poster.jpg" src="ideas/001-solar-cinema/media/solar-cinema.mp4" aria-label="Borrowed Daylight / 借一天光">
+          <track kind="subtitles" srclang="en" label="English" src="ideas/001-solar-cinema/media/en.vtt">
+        </video>
+      </div>
+      <figcaption>
+        <span data-en="53 s · silent 3D simulation">53 秒 · 无声 3D 模拟</span>
+        <a href="ideas/001-solar-cinema/media/solar-cinema.mp4" download data-en="Download MP4 ↓">下载影片 ↓</a>
+      </figcaption>
+      <div class="cue">
+        <button data-start="8.5"><span>00:08</span><b data-en="Time lapse">窗边缩时</b></button>
+        <button data-start="19"><span>00:19</span><b data-en="Layers">拆开看</b></button>
+        <button data-start="25.5"><span>00:25</span><b data-en="One ray">鲸背上的光</b></button>
+        <button data-start="44"><span>00:44</span><b data-en="A cloud">云遮住太阳</b></button>
+      </div>
+    </figure>
+  </section>
+  <section id="test">
+    <div class="wrap experiment">
+      <div class="diagram">
+        <canvas width="960" height="568" role="img" aria-label="Whale on a translucent screen / 描图纸上的鲸鱼"></canvas>
+        <div class="readout"><output id="clock" for="time">12:00</output><span id="state"></span></div>
+        <input type="range" id="time" min="-1000" max="1000" step="1" value="0" aria-label="Local solar time / 真太阳时">
+        <div class="ticks"><button data-time="-1000">10:33</button><button data-time="0">12:00</button><button data-time="1000">13:27</button></div>
+      </div>
+      <div>
+        <p class="index" data-en="On the screen　/　Solar time">纸面实验　/　真太阳时</p>
+        <h2 data-en="Why leave a gap?">为什么要隔开 3 毫米？</h2>
+        <p data-en="Slide the clock. Sunlight reaches each slit through a different strip of the drawing. Now press the sheets together and try again. Does the whale still move?">拖动时间轴。阳光穿过同一道细缝时，会照到画里的不同部分。再把两张片贴在一起试试，鲸鱼还会动吗？</p>
+        <div class="settings" role="group" aria-label="Gap / 间距">
+          <button data-gap="3" aria-pressed="true" data-en="3 mm gap">间隔 3 mm</button>
+          <button data-gap="0" aria-pressed="false" data-en="No gap">贴合 0 mm</button>
+        </div>
+        <small data-en="Idealized light paths at the equinox. Actual brightness and contrast still need a physical test.">按春分光路模拟。实际亮度、油墨遮光和纸张散射仍待打样。</small>
+      </div>
+    </div>
+  </section>
+  <section class="wrap more">
+    <h2 data-en="From the window to the workbench">从窗边到工作台</h2>
+    <div class="grid">
+      <a href="ideas/001-solar-cinema/lab/window.html">
+        <img loading="lazy" src="site/room.jpg" width="640" height="360" alt="">
+        <strong data-en="Rotate the frame ↗">旋转相框 ↗</strong>
+        <span data-en="Move through the room, separate the sheets and block the sunlight.">走到窗边，拆开两张片，再遮住太阳。</span>
+      </a>
+      <a href="ideas/001-solar-cinema/lab/viewpoints.html">
+        <img loading="lazy" src="site/paper.webp" width="640" height="360" alt="">
+        <strong data-en="Compare six views ↗">看六个视角 ↗</strong>
+        <span data-en="Keep time fixed. Compare the front, the back and the shadow on the desk.">时间不动，换到窗边、正面或侧面看看。</span>
+      </a>
+      <a href="https://github.com/iyuzhang/what-if-lab/blob/main/ideas/001-solar-cinema/BUILD.md" data-guide>
+        <img loading="lazy" src="site/parts.jpg" width="640" height="360" alt="">
+        <strong data-en="Build the A4 experiment ↗">自己做一张 ↗</strong>
+        <span data-en="Start with one inkjet transparency, tracing paper and a small lamp.">准备喷墨透明片和描图纸，先用一盏灯验证。</span>
+      </a>
+    </div>
+    <div class="links">
+      <a href="https://github.com/iyuzhang/what-if-lab/tree/main/ideas/001-solar-cinema" data-en="Research notes and tests ↗">完整笔记与检验 ↗</a>
+      <a href="ideas/001-solar-cinema/lab/seasons.html" data-en="Seasonal print studio (中文) ↗">进阶实验 · 季节制版间 ↗</a>
+      <a href="ideas/001-solar-cinema/scene/solar-window.blend" download data-en="Blender scene ↓">Blender 窗边场景 ↓</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><a href="https://github.com/iyuzhang">@iyuzhang ↗</a><a href="https://github.com/iyuzhang/what-if-lab/issues" data-en="Share a build or a failed test ↗">分享你的打样结果 ↗</a></footer>
+</body></html>
