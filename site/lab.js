@@ -18,7 +18,7 @@
     find('.lang').href = './';
     find('[data-guide]').href = find('[data-guide]').href.replace('BUILD.md', 'BUILD.en.md');
     find('track').default = true;
-    film.textTracks[0].mode = 'showing';
+    if (film.textTracks.length) film.textTracks[0].mode = 'showing';
   }
 
   function wireFilm() {

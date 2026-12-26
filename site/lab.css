@@ -95,3 +95,5 @@ figcaption{font-size:12px}
 footer{font-size:13px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+[hidden]{display:none!important}

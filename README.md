@@ -1,6 +1,6 @@
 # 奇想实验室 · What If Lab
 
-[English](README.en.md)　/　[在线展厅](https://iyuzhang.github.io/what-if-lab/)　/　[关于我](https://github.com/iyuzhang)
+[English](README.en.md)　/　[奇想目录](ideas/)　/　[在线展厅](https://iyuzhang.github.io/what-if-lab/)　/　[关于我](https://github.com/iyuzhang)
 
 我喜欢把一个古怪的问题推到可以动手试的那一步。这里收着我的奇思妙想、演示和制作笔记。每一篇都留一个能推翻它的实验。
 
